@@ -31,6 +31,7 @@ The dataset is publicly available at:
 | --- | --- |
 | [My Gitskills bot agent analysis.ipynb](My%20Gitskills%20bot%20agent%20analysis.ipynb) | Quantitative analysis of AI involvement in skill-file creation and revision, commit classification, and identification of AI-agent bot contributions. |
 | [show_row_evidence.ipynb](show_row_evidence.ipynb) | Retrieval of GitHub evidence associated with individual commits in the manually analyzed sample. |
+| [skill_commit_sample_100.xlsx](skill_commit_sample_100.xlsx) | Sample of 100 AI-agent bot commits and their manual annotations used to address RQ3. |
 
 ## Commit Classification Patterns
 
